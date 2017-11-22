@@ -1,4 +1,4 @@
-# Use case
+### Use case
 Freddy Jupyter lives in Amsterdam and works in Rotterdam. Because of the responsible nature of his firm combined with his recent promotion, his company has provided him with a BMW i3. Today is Friday, and because of the regular Friday afternoon drinks, a lot of people showed up at the firm. All parking spots who are equipped with charging stations were taken, but Freddy will need some additional power to secure his drive back home.
 
 Freddy realises that the municipality of Rotterdam has had the ambition to install many charging stations and to improve facilities for electric vehicles in the city centre and he is considering to combine his problem with going shopping after work on a Friday evening. Unfortunately, Rotterdam is very busy, making Freddy fear that he might run out of power while stuck in a traffic jam or when looking all over the city for an available spot with charging station. While stressing his case to its colleagues at the end of the day, his supervisor introduces the mobile app "Sir Park-a-Lot", a user-friendly parking application that will estimate the optimal route for anyone who is looking for a parking spot, taking multiple criteria into account. Freddy happily installs the new app and puts it to work!
@@ -12,4 +12,4 @@ The app uses these preferences and finds a quick route to an available charging 
 
 After taking his time to buy everything he needs to prepare a lovely meal later for himself and his wife, Freddy arrives at his sufficiently charged car and drives back home.
 
-# User experience workflow
+### User experience workflow
