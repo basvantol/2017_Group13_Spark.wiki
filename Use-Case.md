@@ -5,7 +5,7 @@ Freddy realises that the municipality of Rotterdam has had the ambition to insta
 
 "Sir Park-a-Lot" will calculate your desired route by providing it with your wishes. For Freddy, these wishes can be defined as follows:
 - Vehicle type: EV
-- Destination: Rotterdam City Centre, "Markhal"
+- Destination: Rotterdam City Centre, "Markthal"
 - Proximity preferences: None (one could choose train/bus/taxi/tram connections nearby)
 
 The app uses these preferences and finds a quick route to an available charging station very near his desired location. The route bypasses most of the traffic, but indicates some traffic intensity on a few sections and estimates how long it would take. The duration and distance are well within Freddy's range and just to be sure Freddy quickly checks the additional info that is provided. He finds out that the costs of this parking spot are quite high and there is a cheaper alternative located just 5 minutes away from the first given option. Since this still remains well within his range, the cheaper alternative is selected and the new route is shown. Freddy follows the route and he arrives well in time at the charging station, connects his vehicle and walks, relaxed and satisfied, towards the Markthal.
