@@ -8,6 +8,4 @@ Freddy realises that the municipality of Rotterdam has had the ambition to insta
 After taking his time to buy everything he needs to prepare a lovely meal later his wife and himself, Freddy arrives at his sufficiently charged car and drives back home.
 
 ### User experience workflow
-![SPARK User experience workflow](https://github.com/basvantol/GEO1005-Bas-Freek/User_experience_workflow.png)
-
-![Bana](https://www.vitamineenzo.nl/wp-content/uploads/2015/12/banaan_groot.jpg)
+![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/GEO1005-Bas-Freek/master/User_experience_workflow.png)
