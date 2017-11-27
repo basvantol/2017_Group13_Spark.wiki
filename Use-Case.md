@@ -8,4 +8,6 @@ Freddy realises that the municipality of Rotterdam has had the ambition to insta
 After taking his time to buy everything he needs to prepare a lovely meal later his wife and himself, Freddy arrives at his sufficiently charged car and drives back home.
 
 ### User experience workflow
+In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_ and _PARK Database_. The _GEO Database_ is the geographical database, which provides map and (live) traffic data. The _PARK Database_ provides live parking data that is used to find open parking spots and to distinct charging stations from normal parking spots.
+
 ![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/GEO1005-Bas-Freek/master/User_experience_workflow.png)
