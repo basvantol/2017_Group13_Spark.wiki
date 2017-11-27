@@ -9,3 +9,5 @@ After taking his time to buy everything he needs to prepare a lovely meal later 
 
 ### User experience workflow
 ![SPARK User experience workflow](https://github.com/basvantol/GEO1005-Bas-Freek/User_experience_workflow.png)
+
+![Bana](https://www.vitamineenzo.nl/wp-content/uploads/2015/12/banaan_groot.jpg)
