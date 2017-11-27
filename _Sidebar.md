@@ -1,0 +1,1 @@
+![SPARK - The Smart Parking App](https://github.com/basvantol/GEO1005-Bas-Freek/blob/master/start%20screen.png)
