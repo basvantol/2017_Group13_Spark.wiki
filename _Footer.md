@@ -1,1 +1,1 @@
-© 2017 - Akkermans & Van Tol application design studio.
+© 2017 - **Akkermans & Van Tol™** application design studio.
