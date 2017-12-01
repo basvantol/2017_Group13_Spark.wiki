@@ -10,3 +10,21 @@ After taking his time to buy everything he needs to prepare a lovely meal later 
 In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_ and _PARK Database_. The _GEO Database_ is the geographical database, which provides map and (live) traffic data. The _PARK Database_ provides live parking data that is used to find open parking spots and to distinct charging stations from normal parking spots.
 
 ![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/GEO1005-Bas-Freek/master/UXW.png)
+
+
+# EDIT:
+Urban planning aspect:
+1. Collaborative planning
+2. Users share personal data by creating account:
+* Home address
+* Availability of private charging station at home
+* Work address
+* Availability of private charging station at work
+3. When used, users primarily add information:
+* Destination --> Is used to gather data about desired destinations, creating "hotspots" et cetera.
+* Charging station choice
+* When nothing found (or undesirably far away): suggest desired location
+4. "Post" journey:
+* Rating of parking experience (1 tot 5)
+* IF rating < 3 --> ask if the issue is QUANTITY at that location.
+* IF NO --> suggest location for charging spot.
