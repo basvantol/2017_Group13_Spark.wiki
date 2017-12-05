@@ -8,9 +8,21 @@ Freddy realises that the municipality of Rotterdam has had the ambition to insta
 * Work address
 * Availability of private charging availability (Yes/No/Shared)
 
+After creating an account, the app tracks the user's destination and shows the area. To navigate, Freddy selects the search bar and enters "Markthal" as his destination. The app shows a map of the area around the Markthal, indicating all charging stations. Freddy can now see all spots and the app shows which are occupied and which are available. He picks the nearest charging station at the end of the street _Zijl_ and views the information that is provided by the app: 
+* Free parking spots: 1
+* Travel time: 15 minutes
+* E.T.A.: 18:10
+* Max parking duration: -
+* Costs: 3,80 €/hour
 
+The travel time of 15 minutes is well within his range and the location is fine, but Freddy will look further, for he might find cheaper spots available. After scanning a few spots, he finds another available station at the _Pannekoekstraat_. The spot is cheaper and just a few minutes away! 
+* Free parking spots: 1
+* Travel time: 20 minutes
+* E.T.A.: 18:15
+* Max parking duration: 2 hours
+* Costs: 3,10 €/hour
 
- Freddy enters "Markthal" and the app shows a map of the area around the Markthal, indicating all parking spots. It shows all parking spots, but Freddy spots some EV charging stations between them! To clear this all up, he selects settings and checks the box _EV_. The app now shows charging stations only! Freddy picks the nearest charging station at the end of the street _Zijl_ and the app finds the quickest route to the spot. The route bypasses most of the heavy traffic, but indicates some traffic intensity on a few sections and estimates how long it would take him to get to the parking spot. The duration and distance are well within Freddy's range and just to be sure, he quickly checks the additional info that is provided. When selecting a spot, **SPARK** pops up a small box that indicates the _nr of free parking spots_, the _route duration_, the _E.T.A._, the _max park time_, and the _parking costs per hour_. He finds out that the costs of this parking spot are quite high and he wants to know if there is a cheaper alternative nearby. He browses through the options and finds one slightly cheaper just a few minutes away at the _Pannekoekstraat_. Since this still remains well within his range, this spot will be the one. Freddy follows the route and he arrives well in time at the charging station, connects his vehicle and walks, relaxed and satisfied, towards the Markthal.
+Since Freddy doesn't need more than 2 hours, the travel time is still within his range and the spot is cheaper, he selects this spot instead! The app generates the route and Freddy sets off. He arrives well in time at the charging station, and at that moment, the app prompts the user to evaluate (rate) the spot on a 1 to 5 star scale according to his primary wishes. Freddy is satisfied enough, but would've liked a spot closer to his destination even more, so he rates the spot with 4 stars. He connects his vehicle and walks, relaxed and satisfied, towards the Markthal.
 
 After taking his time to buy everything he needs to prepare a lovely meal later his wife and himself, Freddy arrives at his sufficiently charged car and drives back home.
 
