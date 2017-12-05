@@ -24,7 +24,7 @@ The travel time of 15 minutes is well within his range and the location is fine,
 
 Since Freddy doesn't need more than 2 hours, the travel time is still within his range and the spot is cheaper, he selects this spot instead! The app generates the route and Freddy sets off. He arrives well in time at the charging station, and at that moment, the app prompts the user to evaluate (rate) the spot on a 1 to 5 star scale according to his primary wishes. Freddy is satisfied enough, but would've liked a spot closer to his destination even more, so he rates the spot with 4 stars. He connects his vehicle and walks, relaxed and satisfied, towards the Markthal.
 
-After taking his time to buy everything he needs to prepare a lovely meal later his wife and himself, Freddy arrives at his sufficiently charged car and drives back home.
+After taking his time to buy everything he needs to prepare a lovely meal later at home, Freddy arrives at his sufficiently charged car and drives back home.
 
 ### User experience workflow
 In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_ and _PARK Database_. The _GEO Database_ is the geographical database, which provides map and (live) traffic data. The _PARK Database_ provides live parking data that is used to find open parking spots and to distinct charging stations from normal parking spots.
