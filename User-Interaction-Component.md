@@ -41,15 +41,8 @@ In the figure below, the user experience workflow is shown. The user line shows 
 
 ![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/2017_Group13_Spark/master/UXWv3.png)
 
-### GUI sketches
-Start screen:
-![Start screen](https://github.com/basvantol/2017_Group13_Spark/blob/master/start%20screen.png)
+### GUI concept
+The GUI concept focusses on usability and simplicity. Aesthetically, it is intended to be welcoming and non-distracting. There are 3 main views: _Account-_, _Destination and Routing-_ and _Rating-view_. The _Account-view_ is where the user initially provides his personal data (home and work addresses and corresponding charging facilities). The _Destination and Routing-view_ is for selecting a spot and to help navigate to that spot. The _Rating-view_ is to store the user experience ratings, which can be used for decision makers to provide information for future investments.
 
-Search screen:
-![Search screen](https://github.com/basvantol/2017_Group13_Spark/blob/master/search%20screen.png)
-
-Settings:
-![Settings](https://github.com/basvantol/2017_Group13_Spark/blob/master/settings%20screen.png)
-
-Select Destination:
-![Select Destination](https://github.com/basvantol/2017_Group13_Spark/blob/master/interaction%20screen.png)
+From left to right: _Start screen_, _Account-view_, _Destination and Routing-view_ and _Rating-view_.
+**TO BE COMPLETED, pictures**
