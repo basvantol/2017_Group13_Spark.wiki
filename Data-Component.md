@@ -9,7 +9,16 @@ Describe in specific terms the data component of the SDSS:
 * functions created for data handling
 * other packages and functions used for data handling (if any)
 
-# Data:
+***
+
+### Data types used
+
+To reach to desired functionality, certain data is required. The specific data for **SPARK** to operate sufficiently is listed below. Data types and fields are also mentioned.
+
+** * Road network **
+⋅⋅⋅ The road network blabla
+
+
 
 Roads: Rotterdam roads (Prepared data from BS)
 
