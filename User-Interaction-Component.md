@@ -39,7 +39,7 @@ After taking his time to buy everything he needs to prepare a lovely meal later 
 ### User experience workflow
 In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_, _PARK Database_ and the _TRAFFIC Database_. The _GEO Database_ is the geographical database, which provides roads data. The _PARK Database_ provides parking data that is used to find open parking spots with charging stations. The _TRAFFIC Database_ provides data about estimated travel times per road section per moment of the day.
 
-![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/2017_Group13_Spark/master/UXW2.png)
+![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/2017_Group13_Spark/master/UXWv3.png)
 
 ### GUI sketches
 Start screen:
