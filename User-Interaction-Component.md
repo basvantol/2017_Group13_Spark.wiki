@@ -18,7 +18,7 @@ Freddy realises that the municipality of Rotterdam has had the ambition to insta
 * Work address
 * Availability of private charging availability (Yes/No/Shared)
 
-After creating an account, the app tracks the user's destination and shows the area. To navigate, Freddy selects the search bar and enters "Markthal" as his destination. The app shows a map of the area around the Markthal, indicating all charging stations. Freddy can now see all spots and the app shows which are occupied and which are available. He picks the nearest charging station at the end of the street _Zijl_ and views the information that is provided by the app: 
+After creating an account, the app tracks the user's destination and shows the area. To navigate, Freddy selects the search bar and enters "Markthal" as his destination. The app shows a map of the area around the Markthal, indicating all parking spots equipped with charging stations. Freddy can now see all spots and the app shows which are occupied and which are available. He picks the nearest charging station at the end of the street _Zijl_ and views the information that is provided by the app: 
 * Free parking spots: 1
 * Travel time: 15 minutes
 * E.T.A.: 18:10
