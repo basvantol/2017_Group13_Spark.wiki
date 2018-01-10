@@ -46,3 +46,5 @@ The GUI concept focusses on usability and simplicity. Aesthetically, it is inten
 
 From left to right: _Start screen_, _Account-view_, _Destination and Routing-view_ and _Rating-view_.
 **TO BE COMPLETED, pictures**
+
+### Actual GUI and application windows
