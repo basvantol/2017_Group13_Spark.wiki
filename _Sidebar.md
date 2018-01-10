@@ -1,1 +1,1 @@
-![SPARK - The Smart Parking App](https://github.com/basvantol/2017_Group13_Spark/blob/master/GUI%20Sketches/logo.png)
+![SPARK - The Smart Parking App](https://github.com/basvantol/2017_Group13_Spark/blob/master/GUI%20Sketches/spark.png)
