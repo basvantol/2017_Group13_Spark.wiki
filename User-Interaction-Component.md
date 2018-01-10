@@ -1,12 +1,3 @@
-Describe all the features related to user interface and user workflow. It should include:
-
-* Description of one Use Case for the selected scenario
-* Diagram of the user experience workflow
-* Explanation of the GUI concept, using sketches and diagrams
-* Screenshots of the actual GUI and application window in its various states, to demonstrate specific features
-
-***
-
 ### Use case
 Freddy Jupyter lives in Amsterdam and works in Rotterdam. Because of the responsible nature of his firm combined with his recent promotion, his company has provided him with an electric BMW i3. Today is a Friday, and because of the regular Friday afternoon drinks, a lot of people showed up at the firm. All parking spots that are equipped with charging stations were taken, but Freddy will still need some additional power to secure his drive back home.
 
