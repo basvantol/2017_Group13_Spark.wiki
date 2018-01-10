@@ -15,7 +15,7 @@ Describe in specific terms the data component of the SDSS:
 
 To reach to desired functionality, certain data is required. The specific data for **SPARK** to operate sufficiently is listed below. Data types and fields are also mentioned.
 
-1. **Road network**
+**1. Road network**
    * BLablablabla
 
 
