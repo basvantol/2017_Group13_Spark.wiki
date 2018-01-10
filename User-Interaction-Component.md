@@ -43,13 +43,13 @@ In the figure below, the user experience workflow is shown. The user line shows 
 
 ### GUI sketches
 Start screen:
-![Start screen](https://github.com/basvantol/GEO1005-Bas-Freek/blob/master/start%20screen.png)
+![Start screen](https://github.com/basvantol/2017_Group13_Spark/blob/master/start%20screen.png)
 
 Search screen:
-![Search screen](https://github.com/basvantol/GEO1005-Bas-Freek/blob/master/search%20screen.png)
+![Search screen](https://github.com/basvantol/2017_Group13_Spark/blob/master/search%20screen.png)
 
 Settings:
-![Settings](https://github.com/basvantol/GEO1005-Bas-Freek/blob/master/settings%20screen.png)
+![Settings](https://github.com/basvantol/2017_Group13_Spark/blob/master/settings%20screen.png)
 
 Select Destination:
-![Select Destination](https://github.com/basvantol/GEO1005-Bas-Freek/blob/master/interaction%20screen.png)
+![Select Destination](https://github.com/basvantol/2017_Group13_Spark/blob/master/interaction%20screen.png)
