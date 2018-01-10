@@ -6,3 +6,16 @@ Describe in specific terms the analysis component of the SDSS:
 * spatial analysis algorithms used
 * functions created for data analysis
 * other packages and functions used for data analysis (if any)
+
+***
+
+### Analysis workflow
+to be completed
+
+### Spatial analysis algorithms used
+- Routing
+- Travel time?
+
+### Functions created for data analysis
+- ?
+
