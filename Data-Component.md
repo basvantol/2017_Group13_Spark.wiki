@@ -58,3 +58,9 @@ To reach to desired functionality, certain data is required. The specific data f
       - Quantity [boolean]
       - Accessibility [boolean]
       - Condition [boolean]
+
+### Data model
+
+Our general data model is shown below. Sequentially, the 3 databases and user input are processed to generate a route for the user and the overall input of the user is stored in the **SPARK** database.
+
+figure
