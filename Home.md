@@ -1,2 +1,2 @@
-Welcome to the GEO1005-Bas-Freek wiki!
+Welcome to the 2017_Group13_Spark wiki!
 
