@@ -54,4 +54,7 @@ To reach to desired functionality, certain data is required. The specific data f
 - User rating
    - Grade [integer]
    - Reasons:
-
+      - Location [boolean]
+      - Quantity [boolean]
+      - Accessibility [boolean]
+      - Condition [boolean]
