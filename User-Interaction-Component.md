@@ -48,3 +48,5 @@ From left to right: _Start screen_, _Account-view_, _Destination and Routing-vie
 **TO BE COMPLETED, pictures**
 
 ### Actual GUI and application windows
+
+![SPARK Screenshots](https://github.com/basvantol/2017_Group13_Spark/blob/master/GUI%20Sketches/GUI%20Screens.png)
