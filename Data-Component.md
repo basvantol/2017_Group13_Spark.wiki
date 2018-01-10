@@ -16,19 +16,42 @@ Describe in specific terms the data component of the SDSS:
 To reach to desired functionality, certain data is required. The specific data for **SPARK** to operate sufficiently is listed below. Data types and fields are also mentioned.
 
 **1. Road network**
-   * BLablablabla
+   * Rotterdam road network data downloaded from BrightSpace (OpenStreetMap).
+   * ESRI shapefile named Rotterdam_roads, type:Vector.
+   * Contains the following data:
+      * Road names
+      * Road locations
+      * Road section distances
 
+**2. Traffic data**
+   * Traffic data extracted from NDW. File contains travel time per moment of the day per road section.
+   * XLS/XMS(?) file named Traffic, type:Vector(?).
+   * Contains the following data:
+      * Travel time data on main roads
 
+**3. Charging station location data**
+   * Parking data is used. The quantity of charging stations in the parking areas are used for giving amounts of available charging spots.
+   * ESRI shape file named Rotterdam_parking, type: Point.
+   * Contains the following data:
+      * Parking spot locations
+      * Number of EV charging spots per location
+      * Parking charges per hour
 
+### Data generated
 
-Roads: Rotterdam roads (Prepared data from BS)
+**SPARK** logs the user data on a general database. This data is to be used and analysed by decision makers to determine where EV charging stations are most desired, or where they may even be redundant. The following data is logged by **SPARK** and saved in a CSV file:
 
-EV Charging stations: Parking spots Rotterdam used to represent EVCS (Prepared data from BS). Add random amounts of available charging stations per spot.
-
-Traffic: Travel time data (RDW 03-03-2016 17:00-19:00)
-
-
-Spark Database Logs:
-- User preferences
+- User information:
+   - Name [string]
+   - HomeAddress [string]
+   - HomeEVAvailability [integer, 0=Yes, 1=No, 2=Shared]
+   - WorkAddress [string] 
+   - WorkEVAvailability [integer, 0=Yes, 1=No, 2=Shared]
+- User input:
+   - Departure location coordinates [integer]
+   - Destination coordinates [integer]
+   - Selection coordinates [integer]
 - User rating
-- User information
+   - Grade [integer]
+   - Reasons:
+
