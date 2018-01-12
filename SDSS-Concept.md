@@ -14,11 +14,17 @@ work in progress
 
 ### Analysis
 
-work in progress
+The analysis component involves two aspects: the app usage and the future analysis. The apps functionality includes the usage side only, so we will elaborate this aspect only. Analysing the best route to a desired location is a compilation of the data listed above. The main calculations are as follows:
+
+* Filtering: Neighbourhood selection input translates into a subset of parking locations, solely containing parking spots in the selected area.
+* Routing: ... algorithm is executed onto the roads dataset to calculate the fastest route from departure location to the destination. 
+* Logging: User input is stored in a *dict/list/csv?*. Logging data contains HomeAddress, HomeChargeAvailability, WorkAddress, WorkChargeAvailability, Rating and Reasons.
+
+The logging data is explicitly relevant to be used by decision-makers in the future.
 
 ### Visualization
 
-The SDSS interface is an interactive map that shows the map of the designated area. When selecting a desired destination, the app shows available parking spots on that area. When selecting a spot, information about the spot pops up. After confirming a selection, a route will be shown to lead the user to his chosen destination. Additionally, two "questionnaires" are included in the app that will provide useful user data for decision-makers. On startup, the user has to provide personal data such as home and work addresses. After using the app, the user is asked to rate his experience, which can be specified by selecting reasons for their judgement, such as location or quantity of EV charging station(s).
+The SDSS interface is an interactive map that shows the map of the designated area. When selecting a desired destination, the app shows available parking spots on that area. When selecting a spot, information about the spot pops up. After selecting the spot, a route will be shown to lead the user to his chosen destination. Additionally, two "questionnaires" are included in the app that will provide useful user data for decision-makers. On startup, the user has to provide personal data such as home and work addresses. After using the app, the user is asked to rate his experience, which can be specified by selecting reasons for their judgement, such as location or quantity of EV charging station(s).
 
 ### Reporting
 
