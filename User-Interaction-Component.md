@@ -30,7 +30,7 @@ After taking his time to buy everything he needs to prepare a lovely meal later 
 ### User experience workflow
 In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_, _PARK Database_ and the _TRAFFIC Database_. The _GEO Database_ is the geographical database, which provides roads data. The _PARK Database_ provides parking data that is used to find open parking spots with charging stations. The _TRAFFIC Database_ provides data about estimated travel times per road section per moment of the day.
 
-![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/2017_Group13_Spark/master/UXWv3.png)
+![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/2017_Group13_Spark/master/UXD.png)
 
 ### GUI concept
 The GUI concept focusses on usability and simplicity. Aesthetically, it is intended to be welcoming and non-distracting. There are 3 main views: _Account-_, _Selection-_, _Routing-_ and _Rating-view_. The _Account-view_ is where the user initially provides his personal data (home and work addresses and corresponding charging facilities). The _Selection-view_ is for selecting a destination. The user can insert his or her desired destination and the app will show the nearest charging stations, which can be selected by the user. The _Routing-view_ is for selecting a spot and to help navigate to that spot. The _Rating-view_ is to store the user experience ratings, which can be used for decision makers to provide information for future investments.
