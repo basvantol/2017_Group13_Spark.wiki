@@ -9,26 +9,19 @@ Freddy realises that the municipality of Rotterdam has had the ambition to insta
 * Work address
 * Availability of private charging availability (Yes/No/Shared)
 
-After creating an account, the app tracks the user's destination and shows the area. To navigate, Freddy selects the search bar and enters "Markthal" as his destination. The app shows a map of the area around the Markthal, indicating all parking spots equipped with charging stations. Freddy can now see all spots and the app shows which are occupied and which are available. He picks the nearest charging station at the end of the street _Zijl_ and views the information that is provided by the app: 
-* Free parking spots: 1
-* Travel time: 15 minutes
-* E.T.A.: 18:10
-* Max parking duration: -
-* Costs: 3,80 €/hour
-
-The travel time of 15 minutes is well within his range and the location is fine, but Freddy will look further, for he might find cheaper spots available. After scanning a few spots, he finds another available station at the _Pannekoekstraat_. The spot is cheaper and just a few minutes away! 
+After creating an account, the app tracks the user's destination and shows the area. To navigate, Freddy gets to choose a neighbourhood first. He wants to go to the "Markthal", so he selects **neighboorhood markthal?**. The app shows a map of the area around the Markthal, indicating all parking spots equipped with charging stations. Freddy can now see all spots and the app shows which are occupied and which are available. He picks the available station at the _Pannekoekstraat_ and the app shows information:
 * Free parking spots: 1
 * Travel time: 20 minutes
 * E.T.A.: 18:15
 * Max parking duration: 2 hours
 * Costs: 3,10 €/hour
 
-Since Freddy doesn't need more than 2 hours, the travel time is still within his range and the spot is cheaper, he selects this spot instead! The app generates the route and Freddy sets off. He arrives well in time at the charging station, and at that moment, the app prompts the user to evaluate (rate) the spot on a 1 to 5 star scale according to his primary wishes. Freddy is satisfied enough, but would've liked a spot closer to his destination even more, so he rates the spot with 4 stars. He connects his vehicle and walks, relaxed and satisfied, towards the Markthal.
+The travel time is well within his range and the costs are not a big deal for now, so he selects the spot! The app generates the route and Freddy sets off. He arrives well in time at the charging station, and at that moment, the app prompts the user to evaluate (rate) the spot on a 1 to 5 star scale according to his primary wishes. Freddy is satisfied enough, but would've liked a spot closer to his destination even more, so he rates the spot with 4 stars and selects location as a reason. He connects his vehicle and walks, relaxed and satisfied, towards the Markthal.
 
 After taking his time to buy everything he needs to prepare a lovely meal later at home, Freddy arrives at his sufficiently charged car and drives back home.
 
 ### User experience workflow
-In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_, _PARK Database_ and the _TRAFFIC Database_. The _GEO Database_ is the geographical database, which provides roads data. The _PARK Database_ provides parking data that is used to find open parking spots with charging stations. The _TRAFFIC Database_ provides data about estimated travel times per road section per moment of the day.
+In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_, _PARK Database_ and the _ROADS Database_. The _GEO Database_ is the geographical database, which provides map data. The _PARK Database_ provides parking data that is used to find open parking spots with charging stations. The _ROADS Database_ provides data about roads and is used to generate the route.
 
 ![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/2017_Group13_Spark/master/UXD.png)
 
