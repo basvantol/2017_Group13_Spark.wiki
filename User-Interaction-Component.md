@@ -28,5 +28,7 @@ From left to right: _Start screen_, _Account-view_, _Selection view_, _Routing-v
 ![SPARK Screenshots](https://github.com/basvantol/2017_Group13_Spark/blob/master/GUI%20Sketches/GUI%20Screens.png)
 
 ## Actual GUI and application windows
+**SPARK** has several tabs that are to be used in different stages. Each time one tab is used and the entries and selections are confirmed, the app automatically switches to the next tab and disables any other tab than the one that represents the next step. Screenshots of the GUI tabs and an example of the complete programme are shown below:
 
-figures
+![SPARK GUI screens](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/Gui's.png)
+![SPARK Screenshot Rating](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrRating.png)
