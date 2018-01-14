@@ -1,4 +1,4 @@
-### Use case
+## Use case
 Freddy Jupyter lives in Amsterdam and works in Rotterdam. Because of the responsible nature of his firm combined with his recent promotion, his company has provided him with an electric BMW i3. Today is a Friday, and because of the regular Friday afternoon drinks, a lot of people showed up at the firm. All parking spots that are equipped with charging stations were taken, but Freddy will still need some additional power to secure his drive back home.
 
 Freddy realises that the municipality of Rotterdam has had the ambition to install many charging stations and to improve facilities for electric vehicles in the city centre and he is considering to combine his problem with going shopping after work on a Friday evening. Unfortunately, Rotterdam is very busy, making Freddy fear that he might run out of power while stuck in a traffic jam or when looking all over the city for an available spot with charging station. While stressing his case to its colleagues at the end of the day, his supervisor introduces the Smart Parking app, **"SPARK"**, a user-friendly EV parking application that will estimate the optimal route for anyone who is looking for a parking spot, taking multiple parameters into account. Most importantly, besides helping the user to find a desired charging station, the user contributes to the municipality's planning process by providing realtime information. It uses the departure, destination and preferences data of each user to determine deficiencies and hot-spots concerning EV charging stations and designated parking spaces. Freddy likes the convenience of having an app to find a charging station, and would happily contribute in making Rotterdam even more EV-friendly! Freddy happily installs the new app and puts it to work.
@@ -20,17 +20,17 @@ The travel time is well within his range and the costs are not a big deal for no
 
 After taking his time to buy everything he needs to prepare a lovely meal later at home, Freddy arrives at his sufficiently charged car and drives back home.
 
-### User experience workflow
+## User experience workflow
 In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_, _PARK Database_ and the _ROADS Database_. The _GEO Database_ is the geographical database, which provides map data. The _PARK Database_ provides parking data that is used to find open parking spots with charging stations. The _ROADS Database_ provides data about roads and is used to generate the route.
 
 ![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/2017_Group13_Spark/master/UXD.png)
 
-### GUI concept
+## GUI concept
 The GUI concept focusses on usability and simplicity. Aesthetically, it is intended to be welcoming and non-distracting. There are 3 main views: _Account-_, _Selection-_, _Routing-_ and _Rating-view_. The _Account-view_ is where the user initially provides his personal data (home and work addresses and corresponding charging facilities). The _Selection-view_ is for selecting a destination. The user can insert his or her desired destination and the app will show the nearest charging stations, which can be selected by the user. The _Routing-view_ is for selecting a spot and to help navigate to that spot. The _Rating-view_ is to store the user experience ratings, which can be used for decision makers to provide information for future investments.
 
 From left to right: _Start screen_, _Account-view_, _Selection view_, _Routing-view_ and _Rating-view_.
 ![SPARK Screenshots](https://github.com/basvantol/2017_Group13_Spark/blob/master/GUI%20Sketches/GUI%20Screens.png)
 
-### Actual GUI and application windows
+## Actual GUI and application windows
 
 figures
