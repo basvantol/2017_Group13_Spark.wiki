@@ -20,17 +20,19 @@ After taking his time to buy everything he needs to prepare a lovely meal later 
 In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_, _PARK Database_ and the _ROADS Database_. The _GEO Database_ is the geographical database, which provides base map data. The _PARK Database_ provides parking data that is used to find open parking spots with charging stations. The _ROADS Database_ provides data about roads and is used to generate the route.
 
 ![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/2017_Group13_Spark/master/UXD.png)
+**Figure 7 - SPARK User experience workflow**
 
 ## GUI concept
 The GUI concept focusses on usability and simplicity. Aesthetically, it is intended to be welcoming and non-distracting. There are 3 main views: _Account-_, _Selection-_, _Routing-_ and _Rating-view_. The _Account-view_ is where the user initially provides his personal data (home and work addresses and corresponding charging facilities). The _Selection-view_ is for selecting a destination. The user can insert his or her desired destination and the app will show the nearest charging stations, which can be selected by the user. The _Routing-view_ is for selecting a spot and to help navigate to that spot. The _Rating-view_ is to store the user experience ratings, which can be used for decision makers to provide information for future investments.
 
-From left to right: _Start screen_, _Account-view_, _Selection view_, _Routing-view_ and _Rating-view_.
 ![SPARK Screenshots](https://github.com/basvantol/2017_Group13_Spark/blob/master/GUI%20Sketches/GUI%20Screens.png)
+**Figure 8 - SPARK original GUI concept sketches**
 
 ## Actual GUI and application windows
 **SPARK** has several tabs that are to be used in different stages. Each time one tab is used and the entries and selections are confirmed, the app automatically switches to the next tab and disables any other tab than the one that represents the next step. An example of the complete programme are shown below:
 
 ![SPARK Screenshot Rating](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrRating.png)
+**Figure 9 - SPARK Screenshot**
 
-The next image shows all different GUI tabs:
 ![SPARK GUI screens](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/Gui's.png)
+**Figure 10 - All GUI input tabs**
