@@ -10,21 +10,27 @@ An SDSS should be able to visually inform Freddy where he can find available cha
 
 ### Data
 
-work in progress
+The SDSS model contains many combined sources of data to give the user the information he needs. The following data layers are used as input or output:
+
+- Roads: network of traffic routes attainable to navigate
+- Base map: city boundaries and map area to highlight the working area
+- Parking: parking locations and availability numbers to indicate charging station locations
+- Routing: shortest path to desired destination
+- Account: user data including work and home address and facilities to serve as useful output for decision makers.
+- Rating: user evaluation data including grade and reasons. Rating dataset also stores user name and destination point to be able to filter and group output.
 
 ### Analysis
 
 The analysis component involves two aspects: the app usage and the future analysis. The apps functionality includes the usage side only, so we will elaborate this aspect only. Analysing the best route to a desired location is a compilation of the data listed above. The main calculations are as follows:
 
-* Filtering: Neighbourhood selection input translates into a subset of parking locations, solely containing parking spots in the selected area.
 * Routing: ... algorithm is executed onto the roads dataset to calculate the fastest route from departure location to the destination. 
-* Logging: User input is stored in a *dict/list/csv?*. Logging data contains HomeAddress, HomeChargeAvailability, WorkAddress, WorkChargeAvailability, Rating and Reasons.
+* Logging: User input is stored in separate shape-files. Logging data contains HomeAddress, HomeChargeAvailability, WorkAddress, WorkChargeAvailability, Name, Destinationpoint and Reasons.
 
 The logging data is explicitly relevant to be used by decision-makers in the future.
 
 ### Visualization
 
-The SDSS interface is an interactive map that shows the map of the designated area. When selecting a desired destination, the app shows available parking spots on that area. When selecting a spot, information about the spot pops up. After selecting the spot, a route will be shown to lead the user to his chosen destination. Additionally, two "questionnaires" are included in the app that will provide useful user data for decision-makers. On startup, the user has to provide personal data such as home and work addresses. After using the app, the user is asked to rate his experience, which can be specified by selecting reasons for their judgement, such as location or quantity of EV charging station(s).
+The SDSS interface is an interactive map that shows the map of the designated area. When selecting a spot, a route will be shown to lead the user to his chosen destination. Additionally, two "questionnaires" are included in the app that will provide useful user data for decision-makers. On startup, the user has to provide personal data such as home and work addresses. After using the app, the user is asked to rate his experience, which can be specified by selecting reasons for their judgement, such as location or quantity of EV charging station(s).
 
 ### Reporting
 
