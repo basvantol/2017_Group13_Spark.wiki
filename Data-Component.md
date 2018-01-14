@@ -1,4 +1,4 @@
-### User input
+## User input
 
 When using **SPARK**, the app prompts the user to provide the following input in the corresponding formats, sorted by in-app tabs:
 
@@ -24,7 +24,7 @@ When using **SPARK**, the app prompts the user to provide the following input in
    - Location; bool
    - Condition; bool
 
-### Data types used
+## Data types used
 
 To reach to desired functionality, certain data is required. The specific data for **SPARK** to operate sufficiently is listed below. Data types and fields are also mentioned.
 
@@ -48,7 +48,7 @@ To reach to desired functionality, certain data is required. The specific data f
       * Parking spot locations; pt
       * Parking availability; int
 
-### Data generated
+## Data generated
 **SPARK** is, for the target user, mainly a routing tool that also helps the user to make a choice. An additional data layer called routing_layer (ESRI shapefile, type: Vector) is generated:
 
 **Routing layer**
@@ -72,7 +72,7 @@ Additionally, **SPARK** logs the user data on a general database. This data is t
    - Name; str
    - Destination; pt
 
-### Data model
+## Data model
 
 Our general data model is shown below. Sequentially, the 3 databases and user input are processed to generate a route for the user and the overall input of the user is stored in the 2 data layers as mentioned above.
 
