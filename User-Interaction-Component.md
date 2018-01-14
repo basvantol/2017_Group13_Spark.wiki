@@ -29,7 +29,7 @@ The GUI concept focusses on usability and simplicity. Aesthetically, it is inten
 **Figure 8 - SPARK original GUI concept sketches**
 
 ## Actual GUI and application windows
-**SPARK** has several tabs that are to be used in different stages. Each time one tab is used and the entries and selections are confirmed, the app automatically switches to the next tab and disables any other tab than the one that represents the next step. An example of the complete programme are shown below:
+**SPARK** has several tabs that are to be used in different stages. Each time one tab is used and the entries and selections are confirmed, the app automatically switches to the next tab and disables any other tab than the one that represents the next step. Examples of the complete programme are shown below:
 
 ![SPARK Screenshot Rating](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrRating.png)
 **Figure 9 - SPARK Screenshot**
