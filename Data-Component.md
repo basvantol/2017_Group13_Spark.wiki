@@ -1,5 +1,29 @@
 ### User input
 
+When using **SPARK**, the app prompts the user to provide the following input in the corresponding formats, sorted by in-app tabs:
+
+**Login**
+   - Name; str
+
+**Account**
+   - Name; str
+   - HomeAddress; str
+   - HomeEV; str (Yes/No/Shared)
+   - WorkAddress; str
+   - WorkEV; str (Yes/No/Shared)
+
+**Destination**
+   - Starting point; pt
+   - Destination; pt
+   - Route; vector (automatically generated on click)
+
+**Rating**
+   - Rating; int
+   - Access; bool
+   - Quantity; bool
+   - Location; bool
+   - Condition; bool
+
 ### Data types used
 
 To reach to desired functionality, certain data is required. The specific data for **SPARK** to operate sufficiently is listed below. Data types and fields are also mentioned.
