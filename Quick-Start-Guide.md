@@ -26,7 +26,7 @@ Upon startup, **SPARK** will always show the _Login_ tab first, along with the m
 After having completed the previous steps, you will arrive at the _Destination_ tab. Here you can assign the application to create a route to your desired destination. Routing goes according to the following steps:
 
 1. Click the _Starting point_ button.
-2. Click on your current destination (Departure) on the map.
+2. Click on your current location (Departure) on the map.
 3. Click the _Destination_ button.
 4. Click on your desired destination on the map.
 5. Click the _Show route_ button to generate the shortest route to your desired location.
