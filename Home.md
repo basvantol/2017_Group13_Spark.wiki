@@ -1,4 +1,4 @@
-![SPARK Homepage](https://github.com/basvantol/2017_Group13_Spark/blob/master/Home.png)
+![SPARK Homepage](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/Home.png)
 
 Welcome to the 2017_Group13_Spark wiki!
 
