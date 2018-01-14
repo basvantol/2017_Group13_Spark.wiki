@@ -15,12 +15,11 @@ Upon startup, **SPARK** will always show the _Login_ tab first, along with the m
 
 **SPARK** will enable buttons and tabs only when all information is provided, so don't worry about providing errors! Also upon logging in, you will notice not to be able to login when entering a non existing username.
 
-Login screen:
 ![SPARK Login](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrLogin.png)
+**Figure 1 - Login screen**
 
-Register screen:
 ![SPARK Register](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrAccount.png)
-
+**Figure 2 - Account screen**
 
 ## Routing
 
@@ -35,8 +34,8 @@ After having completed the previous steps, you will arrive at the _Destination_ 
 
 Again, these steps will become more self-explanatory upon usage. The app will only enable the next buttons when the previous step is completed, meaning you cannot show a route when you have not selected your destination yet. Additionally, the _Destination_ tab provides the opportunity to re enter your user info when you want to edit your account.
 
-Routing screen:
 ![SPARK Routing](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrDestination.png)
+**Figure 3 - Destination screen**
 
 ## Rating
 
@@ -49,7 +48,5 @@ The _Rating_ tab is fairly simple. When arrived at the location, rate your exper
 
 After completing the survey, click the _Confirm_ button to save your evaluation.
 
-Rating screen:
 ![SPARK Rating](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrRating.png)
-
-
+**Figure 4 - Rating screen**
