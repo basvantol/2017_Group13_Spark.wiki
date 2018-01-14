@@ -4,24 +4,20 @@ Freddy Jupyter lives in Amsterdam and works in Rotterdam. Because of the respons
 Freddy realises that the municipality of Rotterdam has had the ambition to install many charging stations and to improve facilities for electric vehicles in the city centre and he is considering to combine his problem with going shopping after work on a Friday evening. Unfortunately, Rotterdam is very busy, making Freddy fear that he might run out of power while stuck in a traffic jam or when looking all over the city for an available spot with charging station. While stressing his case to its colleagues at the end of the day, his supervisor introduces the Smart Parking app, **"SPARK"**, a user-friendly EV parking application that will estimate the optimal route for anyone who is looking for a parking spot, taking multiple parameters into account. Most importantly, besides helping the user to find a desired charging station, the user contributes to the municipality's planning process by providing realtime information. It uses the departure, destination and preferences data of each user to determine deficiencies and hot-spots concerning EV charging stations and designated parking spaces. Freddy likes the convenience of having an app to find a charging station, and would happily contribute in making Rotterdam even more EV-friendly! Freddy happily installs the new app and puts it to work.
 
 **SPARK** will find charging stations nearby your desired destination and provides additional data that helps the user to pick a suitable spot. Primarily, after installing, the user creates an account and fills in primary information:
+* Name
 * Home address
 * Availability of private charging availability (Yes/No/Shared)
 * Work address
 * Availability of private charging availability (Yes/No/Shared)
 
-After creating an account, the app tracks the user's destination and shows the area. To navigate, Freddy gets to choose a neighbourhood first. He wants to go to the "Markthal", so he selects Stadrsdriehoek. The app shows a map of the area around the Markthal, indicating all parking spots equipped with charging stations. Freddy can now see all spots and the app shows which are occupied and which are available. He picks the available station at the _Pannekoekstraat_ and the app shows information:
-* Free parking spots: 1
-* Travel time: 20 minutes
-* E.T.A.: 18:15
-* Max parking duration: 2 hours
-* Costs: 3,10 €/hour
+After creating an account, the user can enter his name each time on startup to skip the registration process. To navigate, the app shows Freddy the Destination screen. The app canvas shows the map of the Rotterdam city centre, indicating all available and occupied charging stations. First he needs to tell the app where he is by selecting _starting point_ and clicking on his current location on the canvas. He wants to go to the "Markthal", so he selects _Destination_ and clicks on the nearest, best available charging location, indicated by a green symbol. Freddy picks the available station at the _Pannekoekstraat_ and the app shows the quickest route to the spot. He sets off to follow the indicated route. 
 
-The travel time is well within his range and the costs are not a big deal for now, so he selects the spot! The app generates the route and Freddy sets off. He arrives well in time at the charging station, and at that moment, the app prompts the user to evaluate (rate) the spot on a 1 to 5 star scale according to his primary wishes. Freddy is satisfied enough, but would've liked a spot closer to his destination even more, so he rates the spot with 4 stars and selects location as a reason. He connects his vehicle and walks, relaxed and satisfied, towards the Markthal.
+Freddy arrives well in time at the charging station, and at that moment, the app prompts the user to evaluate (rate) the spot on a 1 to 5 star scale according to his primary wishes. Freddy is satisfied enough, but would've liked a spot closer to his destination even more, so he rates the spot with 4 stars and selects location as a reason. He connects his vehicle and walks, relaxed and satisfied, towards the Markthal.
 
 After taking his time to buy everything he needs to prepare a lovely meal later at home, Freddy arrives at his sufficiently charged car and drives back home.
 
 ## User experience workflow
-In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_, _PARK Database_ and the _ROADS Database_. The _GEO Database_ is the geographical database, which provides map data. The _PARK Database_ provides parking data that is used to find open parking spots with charging stations. The _ROADS Database_ provides data about roads and is used to generate the route.
+In the figure below, the user experience workflow is shown. The user line shows the input of the user and how this influences the apps calculations. The Databases that are used by **SPARK** are also indicated as _GEO Database_, _PARK Database_ and the _ROADS Database_. The _GEO Database_ is the geographical database, which provides base map data. The _PARK Database_ provides parking data that is used to find open parking spots with charging stations. The _ROADS Database_ provides data about roads and is used to generate the route.
 
 ![SPARK User experience workflow](https://raw.githubusercontent.com/basvantol/2017_Group13_Spark/master/UXD.png)
 
