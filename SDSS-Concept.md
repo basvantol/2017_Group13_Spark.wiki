@@ -33,6 +33,7 @@ The logging data is explicitly relevant to be used by decision-makers in the fut
 The SDSS interface is an interactive map that shows the map of the designated area. When selecting a spot, a route will be shown to lead the user to his chosen destination. Additionally, two "questionnaires" are included in the app that will provide useful user data for decision-makers. On startup, the user has to provide personal data such as home and work addresses. After using the app, the user is asked to rate his experience, which can be specified by selecting reasons for their judgement, such as location or quantity of EV charging station(s). An example of the GUI and the display is shown below:
 
 ![SPARK Screenshot destination tab](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrDestination.png)
+**Figure 1 - SPARK Screenshot**
 
 ### Reporting
 
