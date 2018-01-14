@@ -15,6 +15,13 @@ Upon startup, **SPARK** will always show the _Login_ tab first, along with the m
 
 **SPARK** will enable buttons and tabs only when all information is provided, so don't worry about providing errors! Also upon logging in, you will notice not to be able to login when entering a non existing username.
 
+Login screen:
+![SPARK Login](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrLogin.png)
+
+Register screen:
+![SPARK Register](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrAccount.png)
+
+
 ## Routing
 
 After having completed the previous steps, you will arrive at the _Destination_ tab. Here you can assign the application to create a route to your desired destination. Routing goes according to the following steps:
@@ -28,6 +35,9 @@ After having completed the previous steps, you will arrive at the _Destination_ 
 
 Again, these steps will become more self-explanatory upon usage. The app will only enable the next buttons when the previous step is completed, meaning you cannot show a route when you have not selected your destination yet. Additionally, the _Destination_ tab provides the opportunity to re enter your user info when you want to edit your account.
 
+Routing screen:
+![SPARK Routing](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrDestination.png)
+
 ## Rating
 
 The _Rating_ tab is fairly simple. When arrived at the location, rate your experience on a scale of 1 to 5, where 5 represents the user being perfectly satisfied and 1 represents the user to be completely disappointed. To complement your rating, checkboxes are added to select relevant reasons of your judgement. These checkboxes represent the following criteria:
@@ -38,5 +48,8 @@ The _Rating_ tab is fairly simple. When arrived at the location, rate your exper
 - Condition: The charging stations function very well and are in great state (5) or they are broken (1).
 
 After completing the survey, click the _Confirm_ button to save your evaluation.
+
+Rating screen:
+![SPARK Rating](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrRating.png)
 
 
