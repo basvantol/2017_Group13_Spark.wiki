@@ -77,3 +77,4 @@ Additionally, **SPARK** logs the user data on a general database. This data is t
 Our general data model is shown below. Sequentially, the 3 databases and user input are processed to generate a route for the user and the overall input of the user is stored in the 2 data layers as mentioned above.
 
 ![SPARK Datamodel](https://github.com/basvantol/2017_Group13_Spark/blob/master/Datamodel.png)
+**Figure 1 - SPARK Data Model**
