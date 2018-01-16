@@ -2,8 +2,8 @@
 
 SPARK is a QGIS plugin and therefore requires a working version of QGIS (preferably version 2.18). To deploy the plugin, the next steps will have it working:
 
-1. Download the _SPARK_ folder in this GitHub project.
-2. Copy the folder.
+1. Download _SPARK.zip_ from the GitHub release.
+2. Copy the entire unzipped folder (SPARK).
 3. Paste the entire folder in your QGIS plugins directory: _User/_qgis2/python/plugins/_.
 4. Start QGIS.
 5. Go to _Plugins > Manage and Install Plugins... > Installed_ and make sure SPARK is checked.
