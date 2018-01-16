@@ -1,12 +1,3 @@
-Describe the rationale behind the choice of visualisation techniques for the given scenario.
-
-Describe in specific terms the visualisation component of the SDSS:
-
-visualisation elements (maps and/or charts)
-design characteristics of individual elements
-functions created for data visualisation
-other packages and functions used for data visualisation (if any)
-
 The main concept of **SPARK** is to provide useful data for urban planners to gain essential insights regarding usage and preferences of electric vehicle owners. To achieve this, **SPARK** functionalities are aimed at the user, the EV-owner. The added value for the user is a map containing all EV charging stations in Rotterdam and the ability to generate the shortest route the a selected position on this map. The visualisations that are provided by the app are all intended to support these functionalities. The following sections represent all visualisation elements that have been used, including the motivation to do so.
 
 ## Rotterdam boundaries
