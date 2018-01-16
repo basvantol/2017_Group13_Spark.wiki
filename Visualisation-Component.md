@@ -24,12 +24,12 @@ To show the infrastructure of Rotterdam and to allow easy orientation along the 
 
 All possible charging stations should be easily located on the canvas. To achieve this, all spots are indicated on the canvas by using relevant icons. Additionally, the icons are labeled with the number of available charging stations and to allow quick assessment by the user; the icons are shown in red when almost all stations are occupied, green when many are available and yellow for medium availability.
 
-![SPARK icons](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrIcons.png)
+![SPARK icons](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrStations.png)
 **Figure 12 - Charging stations**
 
 ## Route
 
 The app allows the user to generate a route from his departure location to his desired destination. To visualise this, the route is calculated by using the roads map and will be brightly highlighted across these roads. To achieve this, _Dijkstra's Algorithm_ is applied to calculate the shortest path, which is subsequently shown along the corresponding roads.
 
-![SPARK route](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/ScrDisplay.png)
+![SPARK route](https://github.com/basvantol/2017_Group13_Spark/blob/master/Screenshots/Display.png)
 **Figure 12 - Route indicator**
