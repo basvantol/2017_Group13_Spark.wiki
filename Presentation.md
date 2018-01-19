@@ -1,0 +1,1 @@
+View the presentation of the application [here](https://github.com/basvantol/2017_Group13_Spark/blob/master/Presentation%20SPARK.pptx).
